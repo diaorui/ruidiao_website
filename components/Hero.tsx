@@ -34,9 +34,6 @@ const Hero: React.FC<HeroProps> = ({ socialLinks }) => {
         <p className="mt-5 max-w-2xl text-xl sm:text-2xl text-[#423224] leading-relaxed">
           Building a <strike className="text-[#5FACD3] font-semibold">software</strike> life driven by curiosity
         </p>
-        <p className="mt-3 text-base sm:text-lg text-[#423224] font-medium">
-          Indie Creator • Ex-Google Senior Staff Software Engineer
-        </p>
 
         <div className="flex items-center justify-center gap-5 sm:gap-8 mt-8">
           {socialLinks.map((link) => (

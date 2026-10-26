@@ -22,6 +22,9 @@ const AboutMe: React.FC = () => {
 
         <div className="flex-1 text-center">
           <p className="text-lg font-bold text-[#423224]">Google</p>
+          <p className="text-sm text-[#423224]">
+            Senior Staff<br />Software Engineer
+          </p>
           <p className="text-sm text-[#423224]">10+ years</p>
         </div>
 
