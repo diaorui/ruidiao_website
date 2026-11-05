@@ -42,7 +42,7 @@ const LinkIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
 );
 
 export const SOCIAL_LINKS: SocialLink[] = [
-  { name: 'X', url: 'https://x.com/ruidiao', icon: <XIcon className="h-9 w-9 text-[#8B5A2B]" /> },
+  { name: 'X', url: 'https://x.com/ruidiaox', icon: <XIcon className="h-9 w-9 text-[#8B5A2B]" /> },
   { name: 'LinkedIn', url: 'https://linkedin.com/in/ruidiao', icon: <LinkedInIcon className="h-9 w-9 text-[#8B5A2B]" /> },
   { name: 'GitHub', url: 'https://github.com/diaorui', icon: <GitHubIcon className="h-9 w-9 text-[#8B5A2B]" /> },
   { name: 'Substack', url: 'https://ruidiao.substack.com', icon: <SubstackIcon className="h-9 w-9 text-[#8B5A2B]" /> },

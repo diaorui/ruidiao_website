@@ -37,7 +37,7 @@ The analytics script is automatically loaded by the `GoogleAnalytics` component 
 
 ## Social Links
 
-*   **X:** [https://x.com/ruidiao](https://x.com/ruidiao)
+*   **X:** [https://x.com/ruidiaox](https://x.com/ruidiaox)
 *   **LinkedIn:** [https://linkedin.com/in/ruidiao](https://linkedin.com/in/ruidiao)
 *   **GitHub:** [https://github.com/diaorui](https://github.com/diaorui)
 *   **Substack:** [https://ruidiao.substack.com](https://ruidiao.substack.com)
