@@ -1,6 +1,7 @@
 
 import React from 'react';
-import ruidiaoPng from '../ruidiao-ghibli.png';
+import pngImage from '../ruidiao-ghibli.png';
+import webpImage from '../ruidiao-ghibli.webp';
 import type { SocialLink } from '../types';
 
 interface HeroProps {
@@ -8,9 +9,6 @@ interface HeroProps {
 }
 
 const Hero: React.FC<HeroProps> = ({ socialLinks }) => {
-  const webpImage = new URL('../ruidiao-ghibli.webp', import.meta.url).href;
-  const pngImage = new URL('../ruidiao-ghibli.png', import.meta.url).href;
-
   return (
     <div className="relative pt-16 pb-12 sm:pt-20 sm:pb-16 text-center">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
@@ -20,6 +18,9 @@ const Hero: React.FC<HeroProps> = ({ socialLinks }) => {
             <img
               src={pngImage}
               alt="Rui Diao"
+              width={128}
+              height={128}
+              fetchPriority="high"
               className="h-32 w-32 object-cover border-4 border-[#8B5A2B] rounded-full shadow-lg parchment"
               style={{
                 borderRadius: '255px 15px 225px 15px / 15px 225px 15px 255px',

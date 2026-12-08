@@ -3,7 +3,7 @@ import React from 'react';
 
 const AboutMe: React.FC = () => {
   return (
-    <div itemScope itemType="https://schema.org/AboutPage">
+    <div>
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-5 p-5 hand-drawn-card parchment">
         <div className="flex-1 text-center">
           <p className="text-lg font-bold text-[#423224]">Ph.D.</p>
@@ -69,7 +69,7 @@ const AboutMe: React.FC = () => {
 
       {/* Mission Statement - More condensed */}
       <div className="p-5 hand-drawn-card parchment">
-        <p className="text-[#423224] text-base leading-relaxed text-readable" itemProp="description">
+        <p className="text-[#423224] text-base leading-relaxed text-readable">
           I completed a Ph.D. in mathematical optimization at the Chinese Academy of Sciences in 2014, advised by Yu-Hong Dai. After a decade at Google, I'm now an indie creator <span className="text-[#5FACD3] font-bold">exploring ideas that excite me</span> and sharing the journey. Cultivating <span className="text-[#76C168] font-bold">curiosity, empathy, and courage</span> — finding signal in the noise.
         </p>
       </div>

@@ -11,15 +11,9 @@ const LinkIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
 
 const ProjectCard: React.FC<{ project: Project }> = ({ project }) => {
   return (
-    <article
-      className="p-6 hand-drawn-card parchment"
-      itemScope
-      itemType="https://schema.org/SoftwareApplication"
-    >
-      <h3 className="text-2xl font-bold text-[#423224] heading-readable" itemProp="name">{project.title}</h3>
-      <p className="mt-3 text-[#423224] leading-relaxed text-base text-readable" itemProp="description">{project.description}</p>
-      <meta itemProp="url" content={project.primaryLink.url} />
-      <meta itemProp="author" content="Rui Diao" />
+    <article className="p-6 hand-drawn-card parchment">
+      <h3 className="text-2xl font-bold text-[#423224] heading-readable">{project.title}</h3>
+      <p className="mt-3 text-[#423224] leading-relaxed text-base text-readable">{project.description}</p>
 
       <div className="mt-4 flex flex-wrap gap-2">
         {project.tech.map((tech) => (
@@ -35,7 +29,6 @@ const ProjectCard: React.FC<{ project: Project }> = ({ project }) => {
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center justify-center px-6 py-3 text-base font-semibold text-white hand-drawn-btn bg-[#FF9800] hover:bg-[#F57C00]"
-          itemProp="url"
         >
           {project.primaryLink.label}
           <LinkIcon className="ml-2 -mr-1 h-4 w-4" />

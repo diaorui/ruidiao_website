@@ -1,0 +1,34 @@
+# Rui Diao
+
+> Ph.D. in mathematical optimization from the Chinese Academy of Sciences (2014), advised by Yu-Hong Dai. Former Senior Staff Software Engineer at Google, now an indie creator building AI-powered tools focused on privacy and user empowerment.
+
+Personal website: https://ruidiao.dev/
+
+## Profiles
+
+- [X](https://x.com/ruidiaox)
+- [LinkedIn](https://linkedin.com/in/ruidiao)
+- [GitHub](https://github.com/diaorui)
+- [Substack](https://ruidiao.substack.com)
+- [Google Scholar](https://scholar.google.com/citations?user=OrSPeVsAAAAJ)
+- [Hugging Face](https://huggingface.co/ruidiao)
+
+## Research
+
+- [Counterexamples for BFGS-type methods under arbitrary strong Wolfe constants](https://arxiv.org/abs/2609.09686): Sole author. arXiv:2609.09686, 2026.
+- [Complexity analysis and algorithm design of pooling problem](https://doi.org/10.1007/s40305-018-0193-7): with Yu-Hong Dai and Kai Fu. Journal of the Operations Research Society of China, 2018.
+- [A new fully polynomial time approximation scheme for the interval subset sum problem](https://doi.org/10.1007/s10898-017-0514-0): with Ya-Feng Liu and Yu-Hong Dai. Journal of Global Optimization, 2017.
+- [An efficient inexact Newton-CG algorithm for the smallest enclosing ball problem of large dimensions](https://doi.org/10.1007/s40305-015-0097-8): with Ya-Feng Liu, Feng Ye, and Hongwei Liu. Journal of the Operations Research Society of China, 2016.
+
+## Writings
+
+- [Why I Left Google](https://ruidiao.substack.com/p/why-i-left-google) (2025-10-06): Building a Life, Not Just Software. My personal story on transitioning from a decade at Google to a new chapter focused on freedom, curiosity, and craft.
+- [The AI War Isn't About the Bombs. It's About the Railroads.](https://ruidiao.substack.com/p/the-ai-war-isnt-about-the-bombs-its) (2025-10-09): Why AI supremacy won't be won by the best model, but by who controls the data, chips, and distribution. Google's decade of infrastructure investments might be unbeatable.
+
+## Projects
+
+- [Bibliorecs](https://github.com/diaorui/bibliorecs): Personalized book recommendation engine and library account manager built on the Bibliocommons library catalog API. Supports Santa Clara City/County, San Jose, Sunnyvale, and Palo Alto libraries. Built with Python, Flask, model2vec, Bibliocommons API.
+- [KidDeck](https://github.com/diaorui/kid-deck): Plugin-based controller for kids' media. Audio stories, YouTube casting, alarms — all controllable from your phone browser. Built with Python, FastAPI, SSH, Chromecast, Deno.
+- [PeekDeck](https://peekdeck.ruidiao.dev): A flexible dashboard generator that transforms YAML configurations into beautiful, static HTML dashboards. Monitor crypto prices, AI news, and more. Built with Python, Jinja2, GitHub Actions, YAML.
+- [EventSync](https://eventsync.ruidiao.dev): Automatically syncs local Luma events to Google Calendar based on location and category. Select a region on a map, choose event categories (AI, Tech, Arts, etc.), and get a dedicated calendar that updates regularly. Built with Google Apps Script, Google Sheets, OAuth 2.0, Static HTML.
+- [QuoteSearch](https://huggingface.co/spaces/ruidiao/QuoteSearch): A serverless, private, semantic search engine for over 400,000 quotes. Embeddings are precomputed offline with model2vec; search runs entirely in your browser with a tiny static model — no server, no data leaves your device. Built with Web AI, model2vec, Web Worker, Tailwind CSS.

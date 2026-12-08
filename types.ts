@@ -11,6 +11,7 @@ export interface Article {
   title: string;
   description: string;
   url: string;
+  datePublished: string;
 }
 
 export interface Paper {

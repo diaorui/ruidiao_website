@@ -83,12 +83,14 @@ export const ARTICLES: Article[] = [
   {
     title: 'Why I Left Google',
     description: 'Building a Life, Not Just Software. My personal story on transitioning from a decade at Google to a new chapter focused on freedom, curiosity, and craft.',
-    url: 'https://ruidiao.substack.com/p/why-i-left-google?r=j5yr6&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true',
+    url: 'https://ruidiao.substack.com/p/why-i-left-google',
+    datePublished: '2025-10-06',
   },
   {
     title: "The AI War Isn't About the Bombs. It's About the Railroads.",
     description: "Why AI supremacy won't be won by the best model, but by who controls the data, chips, and distribution. Google's decade of infrastructure investments might be unbeatable.",
-    url: 'https://ruidiao.substack.com/p/the-ai-war-isnt-about-the-bombs-its?r=j5yr6&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true',
+    url: 'https://ruidiao.substack.com/p/the-ai-war-isnt-about-the-bombs-its',
+    datePublished: '2025-10-09',
   },
 ];
 
@@ -134,7 +136,7 @@ export const PROJECTS: Project[] = [
     tech: ['Web AI', 'model2vec', 'Web Worker', 'Tailwind CSS'],
     primaryLink: { url: 'https://huggingface.co/spaces/ruidiao/QuoteSearch', label: 'Try It' },
     links: [
-      { url: 'https://ruidiao.substack.com/p/i-built-a-serverless-ai-search-engine?r=j5yr6&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true', label: 'Read the Story' },
+      { url: 'https://ruidiao.substack.com/p/i-built-a-serverless-ai-search-engine', label: 'Read the Story' },
     ],
   },
 ];
